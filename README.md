@@ -23,6 +23,11 @@ Live walkthrough: https://mr-datatools.github.io/poolproof/demo.html
 ![PoolProof overview](screenshots/overview.png)
 ![Largest-pool exclusion scenario](screenshots/scenario.png)
 ![Pool-level source evidence](screenshots/evidence.png)
+![Comparison on a 390-pixel mobile display](screenshots/mobile.png)
+
+The screenshots and walkthrough show the 7 December 2026 edition. The live report and its downloadable PDF use the latest successful publication.
+
+The source snapshot records endpoint URLs, retrieval times and SHA-256 fingerprints of the responses. The normalized pool rows are included for recalculation. Original provider response bodies are not archived.
 
 ## How CoinGecko API is used
 
