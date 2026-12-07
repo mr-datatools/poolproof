@@ -1,10 +1,13 @@
 name: Publish liquidity report
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: '17 5 * * *'
   workflow_dispatch:
+    inputs:
+      initial_edition:
+        description: 'First deployment only: publish the verified bundled edition'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -25,15 +28,23 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check calculations
         run: node --test tests/*.test.mjs
+      - name: Verify no published edition would be replaced
+        if: inputs.initial_edition
+        run: |
+          status=$(curl --silent --show-error --location --output /dev/null --write-out '%{http_code}' https://mr-datatools.github.io/poolproof/data/latest.json)
+          test "$status" = 404
       - name: Collect a complete new edition
-        if: github.event_name != 'push'
+        if: ${{ !inputs.initial_edition }}
+        env:
+          COINGECKO_DEMO_API_KEY: ${{ secrets.COINGECKO_DEMO_API_KEY }}
         run: python3 tools/refresh.py
       - name: Render the matching print report
-        if: github.event_name != 'push'
+        if: ${{ !inputs.initial_edition }}
         run: |
           python3 tools/edition.py --html "$RUNNER_TEMP/edition.html"
-          google-chrome --headless --no-sandbox --disable-gpu --no-pdf-header-footer --user-data-dir="$RUNNER_TEMP/pdf-profile" --print-to-pdf="$PWD/data/edition.pdf" "file://$RUNNER_TEMP/edition.html"
-          test -s data/edition.pdf
+          google-chrome --headless --no-sandbox --disable-gpu --no-pdf-header-footer --user-data-dir="$RUNNER_TEMP/pdf-profile" --print-to-pdf="$RUNNER_TEMP/edition.pdf" "file://$RUNNER_TEMP/edition.html"
+          test -s "$RUNNER_TEMP/edition.pdf"
+          cp "$RUNNER_TEMP/edition.pdf" data/edition.pdf
       - uses: actions/configure-pages@v5
       - name: Assemble public site
         run: |

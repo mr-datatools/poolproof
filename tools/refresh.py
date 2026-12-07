@@ -133,7 +133,7 @@ def collect():
                                   'updatedAt': market.get('last_updated'), 'sourceUrl': 'https://www.coingecko.com/en/coins/' + coin_id, 'apiUrl': market_url},
                        'retrievedAt': receipts[-1]['retrievedAt'], 'excludedPoolRows': skipped, 'pools': pools})
     return {'schemaVersion': 1, 'asOf': receipts[-1]['retrievedAt'], 'network': 'solana',
-            'methodology': {'selection': 'A fixed sample of eight Solana mints. For each, the first page of up to 20 top pools returned by the provider is sorted by reported USD reserves. This is not network-wide coverage.',
+            'methodology': {'selection': "Eight fixed Solana mints. For each mint we take the provider's first page (up to 20 pools), ranked using 24-hour volume and liquidity, then sort those observed pools by USD reserves. Pools outside the page can change the shares and rankings.",
                             'reserve': 'Whole-pool reserve on both sides, not token-side inventory or executable depth.',
                             'scope': 'A pool can appear in two token observations. Never sum token-level totals as network TVL.',
                             'tokenRegistry': 'https://tokens.coingecko.com/solana/all.json', 'poolApiBase': onchain},

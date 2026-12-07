@@ -46,7 +46,7 @@ export function freshness(asOf, now = Date.now()) {
 export function csvCell(value) {
   const string = String(value ?? '');
   // Spreadsheet formula protection applies to source-provided text.
-  const safe = /^[=+\-@\t\r]/.test(string) ? `'${string}` : string;
+  const safe = typeof value === 'string' && /^[=+\-@\t\r]/.test(string) ? `'${string}` : string;
   return `"${safe.replaceAll('"', '""')}"`;
 }
 

@@ -38,11 +38,12 @@ def render(snap):
             names[p["dexId"]] = p["dex"]
         dex = max(sorted(venues), key=venues.get)
         tokens.append(dict(t, pools=pools, total=total, share=values[0]/total,
-                           remaining=total-values[0], dex=numbersafe(names[dex]), dexShare=venues[dex]/total))
+                           remaining=total-values[0], dex=escape(str(names[dex])), dexShare=venues[dex]/total))
     tokens.sort(key=lambda t: (-t["share"], t["symbol"]))
     top = tokens[0]
     n = len(tokens)
     k = sum(t["share"] > Decimal("0.5") for t in tokens)
+    capped = sum(len(t["pools"]) + t.get("excludedPoolRows", 0) >= 20 for t in tokens)
     unique = len({p["address"] for t in tokens for p in t["pools"]})
     mid = median(t["share"]*100 for t in tokens)
     stamp = datetime.fromisoformat(snap["asOf"].replace("Z", "+00:00")).astimezone(timezone.utc)
@@ -76,12 +77,8 @@ def render(snap):
 <div class="pair"><div class="box"><b>EXCLUDE THE LARGEST POOL</b><strong>{currencies(top["remaining"])}</strong><p>Observed reserves remaining across the other pools.</p></div><div class="box"><b>DOMINANT DEX ID</b><strong>{top["dexShare"]*100:.1f}%</strong><p>Share across pools on {top["dex"]}, grouped by the provider's exact venue ID.</p></div></div>
 <div class="k">FIVE LARGEST POOLS &nbsp; / &nbsp; SOURCE LINKS</div>
 <table class="ledger"><thead><tr><th>#</th><th>Pool / venue</th><th>Reported reserves</th><th>Share</th></tr></thead><tbody>{ledger}</tbody></table>
-<div class="k">HOW TO READ THIS EDITION</div><p class="scope">The fixed cohort uses the first page of up to 20 pools per Solana mint returned by the provider. Rows use the reported USD reserve for both sides of each pool. Removing one pool is an arithmetic scenario. Execution depth and slippage depend on position ranges, routing and trade size.</p>
+<div class="k">HOW TO READ THIS EDITION</div><p class="scope">The provider selects pools using 24-hour volume and liquidity. In this edition {capped} of {n} tokens reached its 20-pool page limit. We rank the returned pools by reported reserves. Unobserved pools can change the shares and rankings. Each reserve covers both sides of a pool. Execution depth and slippage depend on position ranges, routing and trade size.</p>
 <p class="scope">Market observations come from CoinGecko's coins/markets endpoint. Pool relations and reserves come from GeckoTerminal by CoinGecko. {link(top["sourceUrl"],"Inspect the token's pool sources")} or {link(top["market"]["sourceUrl"],"open its market record")}.</p>{foot(2)}</section></body></html>'''
-
-
-def numbersafe(value):
-    return escape(str(value))
 
 
 if __name__ == "__main__":

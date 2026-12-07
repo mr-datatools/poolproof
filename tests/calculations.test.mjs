@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { analyseToken, analyseSnapshot, freshness, snapshotCsv } from '../calculations.mjs';
+import { analyseToken, analyseSnapshot, freshness, snapshotCsv, csvCell } from '../calculations.mjs';
 
 test('reserve-weighted concentration, removal, and effective count', () => {
   const token = analyseToken({ pools:[{address:'b',reserveUsd:20},{address:'a',reserveUsd:80}] });
@@ -34,4 +34,9 @@ test('dominant venue groups several pools by exact DEX identifier',()=>{
 
 test('wrong network and boolean reserves are rejected',()=>{
  assert.throws(()=>analyseSnapshot({network:'ethereum',asOf:'2026-12-07T10:00:00Z',tokens:[]}));assert.equal(analyseToken({pools:[{address:'a',reserveUsd:true}]}).total,0);
+});
+test('CSV retains numeric negative changes while protecting source strings',()=>{
+  assert.equal(csvCell(-4.92576),'"-4.92576"');
+  assert.equal(csvCell('-x'), '"\'-x"');
+  assert.equal(csvCell('=SUM(A1)'), '"\'=SUM(A1)"');
 });
