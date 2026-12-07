@@ -1,0 +1,1829 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-07T16:29:32Z",
+  "network": "solana",
+  "methodology": {
+    "selection": "A fixed sample of eight Solana mints. For each, the first page of up to 20 top pools returned by the provider is sorted by reported USD reserves. This is not network-wide coverage.",
+    "reserve": "Whole-pool reserve on both sides, not token-side inventory or executable depth.",
+    "scope": "A pool can appear in two token observations. Never sum token-level totals as network TVL.",
+    "tokenRegistry": "https://tokens.coingecko.com/solana/all.json",
+    "poolApiBase": "https://api.geckoterminal.com/api/v2"
+  },
+  "tokens": [
+    {
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "coinId": "jupiter-exchange-solana",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 0.204894,
+        "change24hPct": -4.92576,
+        "marketCapUsd": 680118725.0,
+        "rank": 80,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/jupiter-exchange-solana",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:27:36Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "name": "JUP / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 1403627.3405,
+          "volume24hUsd": 1193140.77398791,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+          "name": "JUP / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 424474.3152,
+          "volume24hUsd": 1928291.8761911,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "name": "JUP / JitoSOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 307257.3548,
+          "volume24hUsd": 50079.9130887034,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+          "name": "JUP / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 183695.2304,
+          "volume24hUsd": 153859.434230871,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+          "name": "JUP / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 166758.8622,
+          "volume24hUsd": 96702.6011631217,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+          "name": "JUP / bSOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 161365.4039,
+          "volume24hUsd": 23696.9536602447,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+          "name": "MET / JUP",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 112808.5805,
+          "volume24hUsd": 33980.5205272203,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+          "name": "JUP / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 79246.3116,
+          "volume24hUsd": 1004.7659676266,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+          "name": "JUP / USDC",
+          "dexId": "zerofi",
+          "dex": "ZeroFi",
+          "reserveUsd": 66751.8823,
+          "volume24hUsd": 694350.688575832,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "name": "JUP / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 46025.4985,
+          "volume24hUsd": 92486.3464657087,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "name": "JUP / SOL 0.05%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 45623.8247,
+          "volume24hUsd": 53342.1868340815,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "BEsACCmWexHxALNXE66XWWm2U1BmK41p541uAPz8dKcA",
+          "name": "SHACK / JUP",
+          "dexId": "meteora-damm-v2",
+          "dex": "Meteora DAMM V2",
+          "reserveUsd": 45026.212,
+          "volume24hUsd": 1124.4011691836,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BEsACCmWexHxALNXE66XWWm2U1BmK41p541uAPz8dKcA",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+          "name": "MET / JUP",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 29922.6239,
+          "volume24hUsd": 22504.319258082,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "HHMcXebyUakhxnZavV9LBspv8SgsphoEbfhCjz8xPGe1",
+          "name": "JUP / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 20962.8897,
+          "volume24hUsd": 975.9510196812,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HHMcXebyUakhxnZavV9LBspv8SgsphoEbfhCjz8xPGe1",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "Hk25q7zys179Awoyaa15DVT8DmLECwyha1F8Drp3r9Bj",
+          "name": "MET / JUP",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 16417.8801,
+          "volume24hUsd": 1831.8251698345,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Hk25q7zys179Awoyaa15DVT8DmLECwyha1F8Drp3r9Bj",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+          "name": "JUP / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 16180.3146,
+          "volume24hUsd": 61773.0539336402,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "BhQEFZCRnWKQ21LEt4DUby7fKynfmLVJcNjfHNqjEF61",
+          "name": "JUP / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 14466.6477,
+          "volume24hUsd": 8842.4975585126,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BhQEFZCRnWKQ21LEt4DUby7fKynfmLVJcNjfHNqjEF61",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "name": "JUP / RAY 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 14138.6388,
+          "volume24hUsd": 13504.2634110575,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+          "name": "USDC / JUP",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 8014.9399,
+          "volume24hUsd": 8457.977134371,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        },
+        {
+          "address": "CxkW5bCvdxTnmZpnmfBpAh3sSsyk7g54UiZMZnA3Rkmq",
+          "name": "JUP / USDC",
+          "dexId": "meteora-dlmm-pro",
+          "dex": "Meteora DLMM Pro",
+          "reserveUsd": 1107.1713,
+          "volume24hUsd": 17853.8352074362,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CxkW5bCvdxTnmZpnmfBpAh3sSsyk7g54UiZMZnA3Rkmq",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "Jito",
+      "symbol": "JTO",
+      "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "coinId": "jito-governance-token",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 0.158885,
+        "change24hPct": -4.86135,
+        "marketCapUsd": 87753318.0,
+        "rank": 242,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/jito-governance-token",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:27:53Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+          "name": "JTO / JitoSOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 479252.8638,
+          "volume24hUsd": 61085.3240268316,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+          "name": "JTO / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 108786.6164,
+          "volume24hUsd": 18520.5014054344,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+          "name": "JTO / JitoSOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 45131.1508,
+          "volume24hUsd": 927.7286495169,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "93MjUKNKxazKmgS3GBX2Gj2BttEjJUyi7NYeyDHdHSc2",
+          "name": "JTO / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 13809.211,
+          "volume24hUsd": 335.6616903055,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/93MjUKNKxazKmgS3GBX2Gj2BttEjJUyi7NYeyDHdHSc2",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "J9mZ7bACwmutrVq5DgcAjMVFiq4AyMDq5DjwGBgNFtai",
+          "name": "JTO / JitoSOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 12664.6055,
+          "volume24hUsd": 87.3328604046,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/J9mZ7bACwmutrVq5DgcAjMVFiq4AyMDq5DjwGBgNFtai",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "JVoPtWWDsRcLvQosu5fWc2CaNF6jEtJzbxdPtcEuvZo",
+          "name": "JTO / SOL 1%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 12022.8312,
+          "volume24hUsd": 505.6839654066,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/JVoPtWWDsRcLvQosu5fWc2CaNF6jEtJzbxdPtcEuvZo",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+          "name": "JTO / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 9454.344,
+          "volume24hUsd": 13.1148167036,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "HaQvS9tCTJoSc9Tp3TbgwM183TMKYjq8obxNNdeB6UD2",
+          "name": "JTO / tip",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 3833.5048,
+          "volume24hUsd": 19.8423630089,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HaQvS9tCTJoSc9Tp3TbgwM183TMKYjq8obxNNdeB6UD2",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "GZcP3ANuTD15ZrYaF1RacomBKXVCCKvXYyWVDaEDqkKi",
+          "name": "JTO / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 3590.2381,
+          "volume24hUsd": 95.258810681,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/GZcP3ANuTD15ZrYaF1RacomBKXVCCKvXYyWVDaEDqkKi",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "BjdtEjiPvvcWyBGE2RhHyTkF9qgPnGDZVBhkmvyWoiMM",
+          "name": "JTO / PIGGYBANK",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 1786.1054,
+          "volume24hUsd": 12.3980321378,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BjdtEjiPvvcWyBGE2RhHyTkF9qgPnGDZVBhkmvyWoiMM",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "AwBhvNXf5X5hNbC1jAqrJ7Stx5xLuG97xDjJ9PNy1h65",
+          "name": "JTO / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1459.1086,
+          "volume24hUsd": 565.11075649,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/AwBhvNXf5X5hNbC1jAqrJ7Stx5xLuG97xDjJ9PNy1h65",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "G3rceWMaDfkaekf2VL7BtKEY4YiujjiM5J1nKCMzMEBG",
+          "name": "JTO / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1251.8675,
+          "volume24hUsd": 48.7028069522,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/G3rceWMaDfkaekf2VL7BtKEY4YiujjiM5J1nKCMzMEBG",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "GK7Tpdb3q36qG42zsXFur7Me2GeghGPUzmK2bzpywZLT",
+          "name": "JTO / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1168.9192,
+          "volume24hUsd": 5.3065121737,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/GK7Tpdb3q36qG42zsXFur7Me2GeghGPUzmK2bzpywZLT",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "DbiXsoQKk3JpY5QHrWzWuJr1BfFiFZYZBp97KutEm6sM",
+          "name": "JTO / SJ",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 905.9394,
+          "volume24hUsd": 61.5471386414,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/DbiXsoQKk3JpY5QHrWzWuJr1BfFiFZYZBp97KutEm6sM",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "2x6oDcyFpWqogTMxbbTAHHMqAsefFdApDdpiTJbgzPHQ",
+          "name": "JTO / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 810.5573,
+          "volume24hUsd": 4.9438065004,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2x6oDcyFpWqogTMxbbTAHHMqAsefFdApDdpiTJbgzPHQ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "543uAUUEQgVqnppQaxQJVvLV2QYbBgomoKJvXMVZYV3F",
+          "name": "FM / JTO",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 751.3647,
+          "volume24hUsd": 6.7105290646,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/543uAUUEQgVqnppQaxQJVvLV2QYbBgomoKJvXMVZYV3F",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "7ojPW1fd2ta84A6twN16c2H4EVaJ9NEBgzXxnqWPYjby",
+          "name": "JTO / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 733.3135,
+          "volume24hUsd": 19.6293413503,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/7ojPW1fd2ta84A6twN16c2H4EVaJ9NEBgzXxnqWPYjby",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "Fo7fFrgRfWGmKZpTaXBZt1K5rr93ZRMAon1TYTox3itG",
+          "name": "JTO / DFN",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 582.5853,
+          "volume24hUsd": 11.826040945,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Fo7fFrgRfWGmKZpTaXBZt1K5rr93ZRMAon1TYTox3itG",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "CATwaLAaExjs1Rk8vjB1UoNwUC42rQsvWCN1A6BmDqxS",
+          "name": "JTO / Bonk",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 476.5462,
+          "volume24hUsd": 22.0301893206,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CATwaLAaExjs1Rk8vjB1UoNwUC42rQsvWCN1A6BmDqxS",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        },
+        {
+          "address": "7Skeh8LqY9pEzi5FTHG4dK2isLYw94Jge5AMLnpNEx8D",
+          "name": "JTO / TERRA",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 448.5984,
+          "volume24hUsd": 16.847751345,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/7Skeh8LqY9pEzi5FTHG4dK2isLYw94Jge5AMLnpNEx8D",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "Orca",
+      "symbol": "ORCA",
+      "address": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "coinId": "orca",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 1.075,
+        "change24hPct": -4.09885,
+        "marketCapUsd": 65382938.0,
+        "rank": 310,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/orca",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:28:09Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "2p7nYbtPBgtmY69NsE8DAW6szpRJn7tQvDnqvoEWQvjY",
+          "name": "ORCA / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 590832.2655,
+          "volume24hUsd": 34383.8282997191,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2p7nYbtPBgtmY69NsE8DAW6szpRJn7tQvDnqvoEWQvjY",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "2ZnVuidTHpi5WWKUwFXauYGhvdT9jRKYv5MDahtbwtYr",
+          "name": "ORCA / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 531502.0855,
+          "volume24hUsd": 16405.2487876163,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2ZnVuidTHpi5WWKUwFXauYGhvdT9jRKYv5MDahtbwtYr",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG",
+          "name": "ORCA / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 360524.496,
+          "volume24hUsd": 307275.086113006,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "Ema46A5kTJCd9DYP68CpBgCTfjaA1WoKxXTtx9uHtJLu",
+          "name": "ORCA / xORCA",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 313189.117,
+          "volume24hUsd": 13269.7117587083,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Ema46A5kTJCd9DYP68CpBgCTfjaA1WoKxXTtx9uHtJLu",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "3P6avGpSKCDhRriqiJfZd2gb6gLip1D1NMcVJ821zGu8",
+          "name": "ORCA / xORCA",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 146834.9556,
+          "volume24hUsd": 0.8546425518,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3P6avGpSKCDhRriqiJfZd2gb6gLip1D1NMcVJ821zGu8",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "5Z66YYYaTmmx1R4mATAGLSc8aV4Vfy5tNdJQzk1GP9RF",
+          "name": "ORCA / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 104315.7898,
+          "volume24hUsd": 80249.7797243304,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5Z66YYYaTmmx1R4mATAGLSc8aV4Vfy5tNdJQzk1GP9RF",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "4maoSBQHBsKafpQ5onsSWE1oZWe6fhq53WDL3689Rani",
+          "name": "ORCA / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 85482.4187,
+          "volume24hUsd": 9656.5054379578,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4maoSBQHBsKafpQ5onsSWE1oZWe6fhq53WDL3689Rani",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "49tTgthTYLMPEqozZNyEQifqkGYxHqqDie9YxVczS3iB",
+          "name": "ORCA / mSOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 47159.3574,
+          "volume24hUsd": 1014.913956773,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/49tTgthTYLMPEqozZNyEQifqkGYxHqqDie9YxVczS3iB",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "4iUfim7a3ByE9tK3kBbsv14X1Mn26RHqedb2wXURHsj5",
+          "name": "ORCA / RAY 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 27124.7553,
+          "volume24hUsd": 13438.2876622393,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4iUfim7a3ByE9tK3kBbsv14X1Mn26RHqedb2wXURHsj5",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "HrvrhPtNq8JEGbi7dhMFuXy1Jms49nZrgC6GLjZ3cPyo",
+          "name": "ORCA / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 25617.125,
+          "volume24hUsd": 442.2992488808,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HrvrhPtNq8JEGbi7dhMFuXy1Jms49nZrgC6GLjZ3cPyo",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "As8dRyXjmtYv7xEdtKvmabXZaXrerDYCGhN9qFPRiPqh",
+          "name": "ORCA / Coinomi",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 23638.2071,
+          "volume24hUsd": 95.1894167045,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/As8dRyXjmtYv7xEdtKvmabXZaXrerDYCGhN9qFPRiPqh",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "4YnaUPeZ2fYqpoLrCyprSai8LaDWZxmgb6cGfNHJmyP6",
+          "name": "ORCA / USDT",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 17377.3872,
+          "volume24hUsd": 898.9417493738,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4YnaUPeZ2fYqpoLrCyprSai8LaDWZxmgb6cGfNHJmyP6",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "2ntusSb3dL7LBuTys6wG9pAyB3hWvaei1oa2MucX3Pct",
+          "name": "ORCA / RAY",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 10875.1516,
+          "volume24hUsd": 1597.7953349238,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2ntusSb3dL7LBuTys6wG9pAyB3hWvaei1oa2MucX3Pct",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "3FXJTZEaURvdju3V7Bnj1eV7n2jxKCpTTfBXZmpNGNFU",
+          "name": "ORCA / RAY",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 5563.8641,
+          "volume24hUsd": 9.8986943105,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3FXJTZEaURvdju3V7Bnj1eV7n2jxKCpTTfBXZmpNGNFU",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "3i5SWDnhPVq3pid3FnVoADAe4sQSmHw6dQe7L5t8URnf",
+          "name": "JUP / ORCA",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 4442.4439,
+          "volume24hUsd": 47.6436594977,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3i5SWDnhPVq3pid3FnVoADAe4sQSmHw6dQe7L5t8URnf",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "3KzeAMn3S3RNgdLpr1nwVMdZ1E1Cq4QAv2UadQuKKZiP",
+          "name": "ORCA / SOL 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 4100.0889,
+          "volume24hUsd": 746.0577537625,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3KzeAMn3S3RNgdLpr1nwVMdZ1E1Cq4QAv2UadQuKKZiP",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "4pLGbgRPFm1DVU75f9sFP63DcHXC5paHTBXfdqQnjR29",
+          "name": "ORCA / USDC",
+          "dexId": "hadron",
+          "dex": "Hadron",
+          "reserveUsd": 1813.673,
+          "volume24hUsd": 1609.7764541949,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4pLGbgRPFm1DVU75f9sFP63DcHXC5paHTBXfdqQnjR29",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "mv8eaHSPV6MUze1FfEvhGsAtdhHPHg5AVFiHnDi7PDu",
+          "name": "ORCA / OPOS",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1766.3293,
+          "volume24hUsd": 35.9961326092,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/mv8eaHSPV6MUze1FfEvhGsAtdhHPHg5AVFiHnDi7PDu",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "BG2gSYa6oEQPQ6KKNqeURaCESVkfQJb1xotRrxgJ1yKd",
+          "name": "ORCA / RAY",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1341.0165,
+          "volume24hUsd": 62.6922015454,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BG2gSYa6oEQPQ6KKNqeURaCESVkfQJb1xotRrxgJ1yKd",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        },
+        {
+          "address": "CqXRyZ23dFwdbMLGEQLhQQRJrzkFB3wBsuH92rp7d3yw",
+          "name": "BTC / ORCA",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 597.079,
+          "volume24hUsd": 160.1106056642,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CqXRyZ23dFwdbMLGEQLhQQRJrzkFB3wBsuH92rp7d3yw",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "Raydium",
+      "symbol": "RAY",
+      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "coinId": "raydium",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 1.2,
+        "change24hPct": -5.65778,
+        "marketCapUsd": 323748212.0,
+        "rank": 112,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/raydium",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:28:25Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+          "name": "RAY / USDC",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 5355111.5443,
+          "volume24hUsd": 638318.236119473,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "AVs9TA4nWDzfPJE9gGVNJMVhcQy3V9PGazuz33BfG2RA",
+          "name": "RAY / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 3094591.3077,
+          "volume24hUsd": 206564.963702251,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/AVs9TA4nWDzfPJE9gGVNJMVhcQy3V9PGazuz33BfG2RA",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+          "name": "RAY / USDT",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 1311873.9257,
+          "volume24hUsd": 159757.76793433,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/DVa7Qmb5ct9RCpaU7UTpSaf3GVMYz17vNVU67XpdCRut",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "name": "RAY / SOL 0.05%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 1174524.2662,
+          "volume24hUsd": 2376448.09362795,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "Enfoa5Xdtirwa46xxa5LUVcQWe7EUb2pGzTjfvU7EBS1",
+          "name": "RAY / SOL 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 328322.2124,
+          "volume24hUsd": 28703.2373434333,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Enfoa5Xdtirwa46xxa5LUVcQWe7EUb2pGzTjfvU7EBS1",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "8iQFhWyceGREsWnLM8NkG9GC8DvZunGZyMzuyUScgkMK",
+          "name": "RAY / ETH",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 274684.2771,
+          "volume24hUsd": 2030.8080432936,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8iQFhWyceGREsWnLM8NkG9GC8DvZunGZyMzuyUScgkMK",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "61R1ndXxvsWXXkWSyNkCxnzwd3zUNB8Q2ibmkiLPC8ht",
+          "name": "RAY / USDC 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 147788.5378,
+          "volume24hUsd": 16557.616561489,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/61R1ndXxvsWXXkWSyNkCxnzwd3zUNB8Q2ibmkiLPC8ht",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "6gpZ9JkLoYvpA5cwdyPZFsDw6tkbPyyXM5FqRqHxMCny",
+          "name": "mSOL / RAY",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 111467.4801,
+          "volume24hUsd": 5621.0203394248,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6gpZ9JkLoYvpA5cwdyPZFsDw6tkbPyyXM5FqRqHxMCny",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "F73euqPynBwrgcZn3fNSEneSnYasDQohPM5aZazW9hp2",
+          "name": "ATLAS / RAY",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 85366.9343,
+          "volume24hUsd": 9732.0235276797,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/F73euqPynBwrgcZn3fNSEneSnYasDQohPM5aZazW9hp2",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "987VwvJZ5FRjWCY9ZwC2tRUGL8FbMT1aF4pUrT7XjPjD",
+          "name": "RAYCAT / RAY",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 72250.4487,
+          "volume24hUsd": 10575.9638278783,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/987VwvJZ5FRjWCY9ZwC2tRUGL8FbMT1aF4pUrT7XjPjD",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "D3C5H4YU7rjhK7ePrGtK1Bhde4tfeiTr98axdZnA7tet",
+          "name": "RAY / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 59037.6171,
+          "volume24hUsd": 20611.9168641375,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/D3C5H4YU7rjhK7ePrGtK1Bhde4tfeiTr98axdZnA7tet",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "5tho4By9RsqTF1rbm9Akiepik3kZBT7ffUzGg8bL1mD",
+          "name": "POLIS / RAY",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 57535.5028,
+          "volume24hUsd": 12995.8560060796,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5tho4By9RsqTF1rbm9Akiepik3kZBT7ffUzGg8bL1mD",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "GaqgfieVmnmY4ZsZHHA6L5RSVzCGL3sKx4UgHBaYNy8m",
+          "name": "RAY / SRM",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 43668.2508,
+          "volume24hUsd": 1594.2000646441,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/GaqgfieVmnmY4ZsZHHA6L5RSVzCGL3sKx4UgHBaYNy8m",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "HS245zT4sjkzrhzqiNDr1WWpqbd9FDisiU61sUsf8MnV",
+          "name": "RAY / USDT 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 36878.2438,
+          "volume24hUsd": 7670.7036632437,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HS245zT4sjkzrhzqiNDr1WWpqbd9FDisiU61sUsf8MnV",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "EyDgEU9BdG7m6ZK4bYERxbN4NCJ129WzPtv23dBkfsLg",
+          "name": "SAMO / RAY",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 35676.2323,
+          "volume24hUsd": 1563.0623021182,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/EyDgEU9BdG7m6ZK4bYERxbN4NCJ129WzPtv23dBkfsLg",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "4iUfim7a3ByE9tK3kBbsv14X1Mn26RHqedb2wXURHsj5",
+          "name": "ORCA / RAY 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 27124.7553,
+          "volume24hUsd": 13438.2876622393,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4iUfim7a3ByE9tK3kBbsv14X1Mn26RHqedb2wXURHsj5",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "J4pcSXKUu6cfURvCrrrujPp73BxUyUr4mDLFxhjwAsi2",
+          "name": "POOL / RAY",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 20940.0667,
+          "volume24hUsd": 973.9974057406,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/J4pcSXKUu6cfURvCrrrujPp73BxUyUr4mDLFxhjwAsi2",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "name": "JUP / RAY 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 14138.6388,
+          "volume24hUsd": 13504.2634110575,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "2ntusSb3dL7LBuTys6wG9pAyB3hWvaei1oa2MucX3Pct",
+          "name": "ORCA / RAY",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 10875.1516,
+          "volume24hUsd": 1597.7953349238,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2ntusSb3dL7LBuTys6wG9pAyB3hWvaei1oa2MucX3Pct",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        },
+        {
+          "address": "7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+          "name": "RAY / USDC",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 8881.5094,
+          "volume24hUsd": 38972.6247166008,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "Pyth Network",
+      "symbol": "PYTH",
+      "address": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "coinId": "pyth-network",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 0.04132849,
+        "change24hPct": -4.53824,
+        "marketCapUsd": 325460119.0,
+        "rank": 111,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/pyth-network",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:28:42Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC",
+          "name": "PYTH / SOL 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 250509.0256,
+          "volume24hUsd": 158964.994354235,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "8erNF5u3CHrqZJXtkfY8CjSxFYF1yqHmN8uDbAhk6tWM",
+          "name": "PYTH / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 52868.7091,
+          "volume24hUsd": 186499.934627403,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8erNF5u3CHrqZJXtkfY8CjSxFYF1yqHmN8uDbAhk6tWM",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+          "name": "JUP / PYTH 1%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 30264.1501,
+          "volume24hUsd": 527.6537714911,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3v2am7LrJD3Vc3XN6b6gH8whQqXbR3u2La3N4BdCzxu3",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+          "name": "JTO / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 9454.344,
+          "volume24hUsd": 13.1148167036,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "Fra9rBL1F5eAgtoqjXsBzZocD1UKbxXoERKVs6e23ixn",
+          "name": "USDC / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 6795.1077,
+          "volume24hUsd": 792.2607633548,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Fra9rBL1F5eAgtoqjXsBzZocD1UKbxXoERKVs6e23ixn",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "EAFMNQMH4eV3r1g1PWeAb6vcDZJLaGrFGjnm5uriwR88",
+          "name": "PythCat / PYTH",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 5679.8986,
+          "volume24hUsd": 198.7241061253,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/EAFMNQMH4eV3r1g1PWeAb6vcDZJLaGrFGjnm5uriwR88",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "6fp6TYrQTTbUwZm7acJFzY6bhNWAZvui2wgaDxA8UPSQ",
+          "name": "PYTH / bSOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 5258.1799,
+          "volume24hUsd": 183.4418336641,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6fp6TYrQTTbUwZm7acJFzY6bhNWAZvui2wgaDxA8UPSQ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "6UJJapjaWALGfDckjxPk6SgMtv4fuvPsmx3WPxc9VTEx",
+          "name": "PYTH / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 4735.0686,
+          "volume24hUsd": 628.9038588149,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6UJJapjaWALGfDckjxPk6SgMtv4fuvPsmx3WPxc9VTEx",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "5wWZoXX7TLFiWe27barLVC5TZ9WwNegMGydoEhnMTmyN",
+          "name": "PYTH / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 3920.6172,
+          "volume24hUsd": 24.765687819,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5wWZoXX7TLFiWe27barLVC5TZ9WwNegMGydoEhnMTmyN",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "DgVsrQKX5JpwjLyXXUyvw5GweT6sKvYgPzsN5JYt6Ny",
+          "name": "PYTH / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 3751.8419,
+          "volume24hUsd": 108.3506856598,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/DgVsrQKX5JpwjLyXXUyvw5GweT6sKvYgPzsN5JYt6Ny",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "D2P4D7xtUAwzd8WRDaNQRcojoKKVyoWVG2PUPYscMT7p",
+          "name": "PYTH / SOL",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 3743.9786,
+          "volume24hUsd": 338.0332574565,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/D2P4D7xtUAwzd8WRDaNQRcojoKKVyoWVG2PUPYscMT7p",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "36Rk6HH9j1jAqGbWTvPs6gbVYDgRjpex4RDv9689KfZA",
+          "name": "HNT / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 3368.8201,
+          "volume24hUsd": 1949.5235045812,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/36Rk6HH9j1jAqGbWTvPs6gbVYDgRjpex4RDv9689KfZA",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "7mPTnzjLgDUPuNU6cx61EaB4bhjexqPLEAf4ng8PpKkq",
+          "name": "bSOL / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 2796.6157,
+          "volume24hUsd": 27.0207174972,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/7mPTnzjLgDUPuNU6cx61EaB4bhjexqPLEAf4ng8PpKkq",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "HghWoQH9YjB2prLqMgrVSCwhzvarSQrzjwHwqVYzyq2M",
+          "name": "PYTH / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 2757.2866,
+          "volume24hUsd": 311.3504707076,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HghWoQH9YjB2prLqMgrVSCwhzvarSQrzjwHwqVYzyq2M",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "E2Z2vqwGRZfJWAFw9DPHWSnCd8dPt9BkhfQ6JyXjthm1",
+          "name": "PYTH / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 2591.3609,
+          "volume24hUsd": 59.080124231,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/E2Z2vqwGRZfJWAFw9DPHWSnCd8dPt9BkhfQ6JyXjthm1",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "GRKz3eiSdFEzpMED5sdw77CJgPSg1X6eCZsKGM6GgNKu",
+          "name": "PYTH / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 2341.1405,
+          "volume24hUsd": 230.1716237269,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/GRKz3eiSdFEzpMED5sdw77CJgPSg1X6eCZsKGM6GgNKu",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "59VtDHQrcDKswbaStjTsjNiqLngjX72UHFqChnpAb93p",
+          "name": "PYTH / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 2138.7694,
+          "volume24hUsd": 80.6533719319,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/59VtDHQrcDKswbaStjTsjNiqLngjX72UHFqChnpAb93p",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "G6eDqTPqNJ332ub1zJo5e6HY3t4N1Qd8CQ7jpvme1fPQ",
+          "name": "POLIS / PYTH",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 1977.916,
+          "volume24hUsd": 294.3664671994,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/G6eDqTPqNJ332ub1zJo5e6HY3t4N1Qd8CQ7jpvme1fPQ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "bWpDAyJ8UidQoYU2rDemfoLE8pWP1p8GYKrxFrCtPbN",
+          "name": "PYTH / SOL",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 1826.7749,
+          "volume24hUsd": 238.9048461828,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/bWpDAyJ8UidQoYU2rDemfoLE8pWP1p8GYKrxFrCtPbN",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        },
+        {
+          "address": "3gYLU5tdbvXw4yFW6HjaXHNwPX2VDKNRXJtcgAz1qFsJ",
+          "name": "PYTH / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1659.4364,
+          "volume24hUsd": 263.4551584873,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3gYLU5tdbvXw4yFW6HjaXHNwPX2VDKNRXJtcgAz1qFsJ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "Helium",
+      "symbol": "HNT",
+      "address": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "coinId": "helium",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 0.19073,
+        "change24hPct": 0.75357,
+        "marketCapUsd": 39399555.0,
+        "rank": 431,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/helium",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:28:59Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "91axdGmMoqQQg2MPUXKxT3bdqX4p2RMLXqZSQgXn2JpM",
+          "name": "HNT / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 191987.5421,
+          "volume24hUsd": 93422.454734062,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/91axdGmMoqQQg2MPUXKxT3bdqX4p2RMLXqZSQgXn2JpM",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "Eqw3bZU92t5LbTFKbaA4MTBvHcvYZDBnW7dxi14wemCF",
+          "name": "HNT / USDC",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 81502.8171,
+          "volume24hUsd": 19939.8170869846,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Eqw3bZU92t5LbTFKbaA4MTBvHcvYZDBnW7dxi14wemCF",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "8JwS5zosnLFT84S1NebSp1HS6aeaxviXYS7jBh9PQ8vp",
+          "name": "HNT / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 15189.7199,
+          "volume24hUsd": 12.061479403,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8JwS5zosnLFT84S1NebSp1HS6aeaxviXYS7jBh9PQ8vp",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "5qrvgpvr55Eo7c5bBcwopdiQ6TpvceiRm42yjHTbtDvc",
+          "name": "HNT / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 9774.2972,
+          "volume24hUsd": 2054.4372541765,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5qrvgpvr55Eo7c5bBcwopdiQ6TpvceiRm42yjHTbtDvc",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "CSP4RmB6kBHkKGkyTnzt9zYYXDA8SbZ5Do5WfZcjqjE4",
+          "name": "HNT / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 8603.5802,
+          "volume24hUsd": 508.5122511658,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CSP4RmB6kBHkKGkyTnzt9zYYXDA8SbZ5Do5WfZcjqjE4",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "45zpzzpZquaVv4BAdXfzNbuba7DAXV32d1sTrUh5wcnW",
+          "name": "HNT / MOBILE",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 7514.021,
+          "volume24hUsd": 601.7882963089,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/45zpzzpZquaVv4BAdXfzNbuba7DAXV32d1sTrUh5wcnW",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "36Rk6HH9j1jAqGbWTvPs6gbVYDgRjpex4RDv9689KfZA",
+          "name": "HNT / PYTH",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 3368.8201,
+          "volume24hUsd": 1949.5235045812,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/36Rk6HH9j1jAqGbWTvPs6gbVYDgRjpex4RDv9689KfZA",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "3DbYRm9WyRbf2KP1q9jPGKqbt81CSRaFDvgc11JdtcMk",
+          "name": "HNT / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1781.1268,
+          "volume24hUsd": 132.1879911454,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3DbYRm9WyRbf2KP1q9jPGKqbt81CSRaFDvgc11JdtcMk",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "YnwvbVvuJ2ij7CsVLShcAeGb52HAqGnt7uQFdjzHcL5",
+          "name": "HNT / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 1662.8443,
+          "volume24hUsd": 4.7149379971,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/YnwvbVvuJ2ij7CsVLShcAeGb52HAqGnt7uQFdjzHcL5",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "3mtGkogPLpGw5yUHLeTAbf9VX1ePLidH4zLJ5NVjibPH",
+          "name": "HNT / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 1164.0565,
+          "volume24hUsd": 156.8964057131,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3mtGkogPLpGw5yUHLeTAbf9VX1ePLidH4zLJ5NVjibPH",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "5gfyVLqdBcGzKn3pK4Jnv4qxXf1hRkCf7JyNnYNzoKRZ",
+          "name": "HNT / MOBILE",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 817.001,
+          "volume24hUsd": 80.6896787258,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5gfyVLqdBcGzKn3pK4Jnv4qxXf1hRkCf7JyNnYNzoKRZ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "9mASjp1PF2tq2yDw73esbXY2WDb8JmwCwkKgG8VepKL4",
+          "name": "HNT / MOBAMBO",
+          "dexId": "meteora-damm-v2",
+          "dex": "Meteora DAMM V2",
+          "reserveUsd": 497.3093,
+          "volume24hUsd": 21.4996509068,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/9mASjp1PF2tq2yDw73esbXY2WDb8JmwCwkKgG8VepKL4",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "8RBAG8pVVRJnP5aVaW468TKK26H3GsVnXtVtso2DuQQA",
+          "name": "HNT / HONEY",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 331.9289,
+          "volume24hUsd": 4.0569165666,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8RBAG8pVVRJnP5aVaW468TKK26H3GsVnXtVtso2DuQQA",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "CPumzvDEb9ipjVma4Mfq5uhuwaGozbTXptwMz2MKYmVp",
+          "name": "IOT / HNT",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 247.2409,
+          "volume24hUsd": 46.6068511481,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CPumzvDEb9ipjVma4Mfq5uhuwaGozbTXptwMz2MKYmVp",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "HoSVougppn8eNuogy9qPn4oaEbuihcUR897wxBy6cSn4",
+          "name": "HNT / iMERA",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 226.8423,
+          "volume24hUsd": 23.530231098,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HoSVougppn8eNuogy9qPn4oaEbuihcUR897wxBy6cSn4",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "CR3tsSktMFsUi8ZePjw6h6fomVXKuveBxPyivLjepM2u",
+          "name": "ZEUS / HNT",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 171.5201,
+          "volume24hUsd": 26.5905689738,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CR3tsSktMFsUi8ZePjw6h6fomVXKuveBxPyivLjepM2u",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "9c9KS9FUoBDAiqKB5xwKA2tjfditwNqKYizSTLb4oKJo",
+          "name": "HNT / MOBAMBO",
+          "dexId": "meteora-damm-v2",
+          "dex": "Meteora DAMM V2",
+          "reserveUsd": 157.4134,
+          "volume24hUsd": 10.9049447425,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/9c9KS9FUoBDAiqKB5xwKA2tjfditwNqKYizSTLb4oKJo",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "BdVg6modDXrbqbrY9NWFTxyzHUmxSZKShs2LcrSiHJe",
+          "name": "TYTR / HNT",
+          "dexId": "meteora-damm-v2",
+          "dex": "Meteora DAMM V2",
+          "reserveUsd": 153.2338,
+          "volume24hUsd": 32.7182269687,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BdVg6modDXrbqbrY9NWFTxyzHUmxSZKShs2LcrSiHJe",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "688xTNrQiqfDmiRBuWNpFLjvzvMQbdwXmjfwWJu165KC",
+          "name": "HNT / GEOD(SOL)",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 122.9515,
+          "volume24hUsd": 6.9462235816,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/688xTNrQiqfDmiRBuWNpFLjvzvMQbdwXmjfwWJu165KC",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        },
+        {
+          "address": "6x6FPHbG1igaDCJ57UScYxg1sFjevhMNaW9md9PfudFx",
+          "name": "HNT / IOT",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 85.1511,
+          "volume24hUsd": 13.1786666885,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6x6FPHbG1igaDCJ57UScYxg1sFjevhMNaW9md9PfudFx",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "Bonk",
+      "symbol": "BONK",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "coinId": "bonk",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 1.94e-06,
+        "change24hPct": 1.48256,
+        "marketCapUsd": 170499336.0,
+        "rank": 155,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/bonk",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:29:15Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+          "name": "Bonk / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 196474.6283,
+          "volume24hUsd": 364380.311762861,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+          "name": "Bonk / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 188579.7084,
+          "volume24hUsd": 218263.5862007,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+          "name": "Bonk / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 81775.8176,
+          "volume24hUsd": 735.4423053659,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+          "name": "Bonk / USDC",
+          "dexId": "zerofi",
+          "dex": "ZeroFi",
+          "reserveUsd": 61746.2623,
+          "volume24hUsd": 230490.353588012,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+          "name": "Bonk / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 48707.0208,
+          "volume24hUsd": 7716.9545684467,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+          "name": "Bonk / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 31226.036,
+          "volume24hUsd": 10596.7135466725,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+          "name": "Bonk / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 30367.0466,
+          "volume24hUsd": 1671.6077123168,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+          "name": "Bonk / SOL 0.25%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 19461.548,
+          "volume24hUsd": 7129.4023926466,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+          "name": "Bonk / USDC",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 19278.2113,
+          "volume24hUsd": 2780.2490956885,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+          "name": "Bonk / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 12755.3296,
+          "volume24hUsd": 922.3308761899,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "2Sra9Xw28W25LecbFhHzV4nP2BoWx7G1mqyMJPnJHFF5",
+          "name": "BOP / Bonk",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 11141.2307,
+          "volume24hUsd": 508.7502810278,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2Sra9Xw28W25LecbFhHzV4nP2BoWx7G1mqyMJPnJHFF5",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+          "name": "Bonk / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 11036.3307,
+          "volume24hUsd": 800.0825104342,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "CSDgj6yHJAouWr3diA2bLwUMzxZp1xyYL18WqDdGunHU",
+          "name": "Bonk / FSG",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 9989.4746,
+          "volume24hUsd": 42403.59570602,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CSDgj6yHJAouWr3diA2bLwUMzxZp1xyYL18WqDdGunHU",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "FLjduG53HF2T9WuJLsZuwJKAVm8Gs91h3NqkGb1dy6gi",
+          "name": "Bonnie / Bonk",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 8542.9738,
+          "volume24hUsd": 344.0199297694,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/FLjduG53HF2T9WuJLsZuwJKAVm8Gs91h3NqkGb1dy6gi",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "N4xy6PT672fPyA969nQy7jTQ17AsMZ1jrbgm8ZvRKYK",
+          "name": "Bonk / USDC",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 6039.821,
+          "volume24hUsd": 669.7073609033,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/N4xy6PT672fPyA969nQy7jTQ17AsMZ1jrbgm8ZvRKYK",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+          "name": "Bonk / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 5587.0376,
+          "volume24hUsd": 2630.1695696356,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+          "name": "Bonk / SOL",
+          "dexId": "meteora",
+          "dex": "Meteora",
+          "reserveUsd": 3890.125,
+          "volume24hUsd": 3009.8693339001,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "62JWQCxy6oTHPqkB5yTFVoS8HWVWtzvykFRNHGU28fEw",
+          "name": "ASYM / Bonk",
+          "dexId": "letsbonk-fun",
+          "dex": "letsbonk.fun",
+          "reserveUsd": 2461.7742,
+          "volume24hUsd": 1775.0219466641,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/62JWQCxy6oTHPqkB5yTFVoS8HWVWtzvykFRNHGU28fEw",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "FHM8SE532yBD51CpLL1uhKHtv93zwUCuMygxt7Wooiwy",
+          "name": "BNKK / Bonk",
+          "dexId": "letsbonk-fun",
+          "dex": "letsbonk.fun",
+          "reserveUsd": 2458.8361,
+          "volume24hUsd": 3824.554948666,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/FHM8SE532yBD51CpLL1uhKHtv93zwUCuMygxt7Wooiwy",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        },
+        {
+          "address": "8WQ4SF5U8ARXHoxLBCQjFH4GybBdMjdFSW2F53mkrSea",
+          "name": "FSG / Bonk",
+          "dexId": "letsbonk-fun",
+          "dex": "letsbonk.fun",
+          "reserveUsd": 2018.3929,
+          "volume24hUsd": 2014.2401926104,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8WQ4SF5U8ARXHoxLBCQjFH4GybBdMjdFSW2F53mkrSea",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1"
+        }
+      ]
+    },
+    {
+      "name": "dogwifhat",
+      "symbol": "WIF",
+      "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "coinId": "dogwifcoin",
+      "sourceUrl": "https://www.geckoterminal.com/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1",
+      "market": {
+        "priceUsd": 0.124901,
+        "change24hPct": -4.9744,
+        "marketCapUsd": 124766858.0,
+        "rank": 192,
+        "updatedAt": "2026-12-07T16:26:50.000Z",
+        "sourceUrl": "https://www.coingecko.com/en/coins/dogwifcoin",
+        "apiUrl": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false"
+      },
+      "retrievedAt": "2026-12-07T16:29:32Z",
+      "excludedPoolRows": 0,
+      "pools": [
+        {
+          "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+          "name": "$WIF / SOL",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 3499524.3783,
+          "volume24hUsd": 544900.684570542,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+          "name": "$WIF / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 89256.479,
+          "volume24hUsd": 240694.421150376,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "6YxMPqMWHVq6NNdfH2cgJFWjK6fwa5KUbixgszauenbP",
+          "name": "wifout / $WIF",
+          "dexId": "raydium",
+          "dex": "Raydium",
+          "reserveUsd": 20118.7149,
+          "volume24hUsd": 3311.66854728,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6YxMPqMWHVq6NNdfH2cgJFWjK6fwa5KUbixgszauenbP",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+          "name": "$WIF / SOL",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 11340.977,
+          "volume24hUsd": 414.4141549194,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+          "name": "$WIF / USDC",
+          "dexId": "orca",
+          "dex": "Orca",
+          "reserveUsd": 6999.9708,
+          "volume24hUsd": 980.6769465172,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "4mMDQ5kG9fFrBSQeedErsUoTBhY5KKnsKWGvenXRTwSy",
+          "name": "$WIF / SOL 1%",
+          "dexId": "raydium-clmm",
+          "dex": "Raydium (CLMM)",
+          "reserveUsd": 2620.0432,
+          "volume24hUsd": 3098.3750975106,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/4mMDQ5kG9fFrBSQeedErsUoTBhY5KKnsKWGvenXRTwSy",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "7Zf5Ptm1goWbnxd4zng1T7YoH7FrjRkH5XEjkDxTNmwk",
+          "name": "USDC / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2511.3028,
+          "volume24hUsd": 2313.6408764908,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/7Zf5Ptm1goWbnxd4zng1T7YoH7FrjRkH5XEjkDxTNmwk",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "2hYcrmWNXPhCfKsdh58cHLwsc21hpam5Qiy4wBNWHevF",
+          "name": "USD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2470.4388,
+          "volume24hUsd": 4526.7896674329,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/2hYcrmWNXPhCfKsdh58cHLwsc21hpam5Qiy4wBNWHevF",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "3CZkDuZfWnFkRxWQBA5mqLziFDDLgkCbG7cDyp5UHsEY",
+          "name": "DWUD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2410.766,
+          "volume24hUsd": 1973.5697290424,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3CZkDuZfWnFkRxWQBA5mqLziFDDLgkCbG7cDyp5UHsEY",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "8fkY9UYRHPNRZdrCCwVHAkQJZmopj5Dt3mtZkrUxEmQc",
+          "name": "USD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2383.402,
+          "volume24hUsd": 2414.2286956163,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/8fkY9UYRHPNRZdrCCwVHAkQJZmopj5Dt3mtZkrUxEmQc",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "6HGDUmjqzWTQhfRotk977NbZJPrE5A1V6tJQCFKF2bTQ",
+          "name": "USD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2378.1112,
+          "volume24hUsd": 2557.3580823577,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/6HGDUmjqzWTQhfRotk977NbZJPrE5A1V6tJQCFKF2bTQ",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "G6idytaSDux2NMh9SKqKGwuXj47AwuFiaNqQDNsdQVE8",
+          "name": "USD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2358.7502,
+          "volume24hUsd": 4308.412028996,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/G6idytaSDux2NMh9SKqKGwuXj47AwuFiaNqQDNsdQVE8",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "692ZihMUBTC1mTjWQy9kZUrfZRdACaV1VRWc3V9ZFxre",
+          "name": "wif / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2334.9171,
+          "volume24hUsd": 1574.2318631024,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/692ZihMUBTC1mTjWQy9kZUrfZRdACaV1VRWc3V9ZFxre",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "3BDTicZ8w3bAjWkjL1BW9uqeYxz2jfGbkEVbeAKrft4v",
+          "name": "WIF / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2330.6694,
+          "volume24hUsd": 4634.2810575627,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/3BDTicZ8w3bAjWkjL1BW9uqeYxz2jfGbkEVbeAKrft4v",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "FDM71xivs7qL91SEhPYh9EndxkAJjdtiMpDdzytQZ4J8",
+          "name": "USD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2312.0433,
+          "volume24hUsd": 6237.7976373534,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/FDM71xivs7qL91SEhPYh9EndxkAJjdtiMpDdzytQZ4J8",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "Dnqn3oX7RebBstC4u8dbecdP8kB8cY3KUT4Um5NwQqhp",
+          "name": "USDC / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2281.9688,
+          "volume24hUsd": 43145.832570113,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/Dnqn3oX7RebBstC4u8dbecdP8kB8cY3KUT4Um5NwQqhp",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "GQznWkXfXwW4odxqG9rEYDT2b9sWKaA2jFsGLzxfCUCM",
+          "name": "USDC / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2269.0558,
+          "volume24hUsd": 6288.2630068243,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/GQznWkXfXwW4odxqG9rEYDT2b9sWKaA2jFsGLzxfCUCM",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "HfjxfdePvD7bcydvLFjNQrRg1QJPiXsteoK8TAw5qY38",
+          "name": "USDC / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2225.0229,
+          "volume24hUsd": 2579.4649095951,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/HfjxfdePvD7bcydvLFjNQrRg1QJPiXsteoK8TAw5qY38",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "F6abSU9b6MzAU9xwQDvz6SFHCtv4xiUr11NMnghXt6ey",
+          "name": "USD / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2220.0797,
+          "volume24hUsd": 97279.7019364702,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/F6abSU9b6MzAU9xwQDvz6SFHCtv4xiUr11NMnghXt6ey",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        },
+        {
+          "address": "BUC3eDowAizobFaWTGELJjkvip3Yv4NURqHoyafnckin",
+          "name": "LILWIF / $WIF",
+          "dexId": "pump-fun",
+          "dex": "Pump.fun",
+          "reserveUsd": 2213.1247,
+          "volume24hUsd": 25804.4428468651,
+          "sourceUrl": "https://www.geckoterminal.com/solana/pools/BUC3eDowAizobFaWTGELJjkvip3Yv4NURqHoyafnckin",
+          "apiUrl": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/markets?ids=jupiter-exchange-solana%2Cjito-governance-token%2Corca%2Craydium%2Cpyth-network%2Chelium%2Cbonk%2Cdogwifcoin&vs_currency=usd&sparkline=false",
+      "retrievedAt": "2026-12-07T16:27:35Z",
+      "sha256": "82389317ad6d942181e5bb8746b2aa06b5b9be8ea1e04b05b70efca83af4f0eb"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:27:36Z",
+      "sha256": "64b9590bef64f94027e02241ead5a6d6d0b9a51038f2db82152402ed0fcf2f18"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:27:53Z",
+      "sha256": "21b98832387e75832be2c926e1ddb2f1763fcef33ec1afabb5c7b7a6cc09cf19"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:28:09Z",
+      "sha256": "841f42d792716bfb99ede66016da5ea2bcfac10e3ec8a40bd15cb9dd86a675f3"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:28:25Z",
+      "sha256": "fcc0f739d55054ebf136792af1395d989c4be3eaaeb76948719d1777df85678f"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:28:42Z",
+      "sha256": "19e0317324993e695707ea8a4cef7e6b007256f5f1ce74757dbea6e9e5700196"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:28:59Z",
+      "sha256": "fba803f8ffdeb1a0cde075f3b0652e04b4acdcca0383c6c4cfe3c03e46f53baf"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:29:15Z",
+      "sha256": "0ac7a39ddff164d2f6ac0edb18bd48a95fef04a85a3d4d806431d306e6a89cfb"
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?include=dex&page=1",
+      "retrievedAt": "2026-12-07T16:29:32Z",
+      "sha256": "ee600b35519936d96dac394db345beeeacef76d042a958f837deb891d5dba8f6"
+    }
+  ]
+}
